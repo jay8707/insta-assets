@@ -1,0 +1,78 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/pop.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body>
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">AI 업무 활용법</div>
+ <h1>제미나이 젬,<br><span class="b">12월 17일</span><br>사라집니다</h1>
+ <p class="lead">개인 계정 기준 · 스킬로 자동 전환<br>회사 계정은 2027년 3월 예정</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 8 →</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">팀장님 수첩</div>
+ <h2>매주 같은 말,<br><span class="b">또 쓰고 있다면</span></h2>
+ <div class="memo">☐ 결론을 <u>맨 위로</u> 올려 주세요<br>☐ 이 숫자 출처가 어디죠?<br>☐ "진행 중" 말고 완료 예정일<br>☐ <s>지난주 피드백 복사 붙여넣기</s></div>
+ <p class="lead">이 반복, 스킬 하나로 맡길 수 있어요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">전환 일정 메모</div>
+ <h2>내 계정은<br><span class="b">언제</span> 바뀌나요?</h2>
+ <div class="memo">개인 계정(만 18세↑)<br>· 11.17 젬 읽기 전용 → <u>12.17 삭제</u><br>Workspace 업무용 · <u>2027년 3월</u><br>Workspace 교육용 · 2027년 6월<br>⚠ .doc·.xls·.ppt·압축·영상 파일은 백업</div>
+ <p class="lead" style="font-size:30px">2026년 11월 Google 공식 도움말 기준</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">업무 흐름</div>
+ <h2>'보고서 검토' 스킬<br><span class="b">5단계</span></h2>
+ <div class="steps"><div>① 반복 업무 하나 고르기</div><i>↓</i><div>② 이름·설명 쓰기</div><i>↓</i><div>③ 지침 + 양식 파일</div><i>↓</i><div>④ / 또는 @로 불러 시험</div><i>↓</i><div>⑤ 숫자·결론은 사람이 확인</div></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">이름·설명 쓰는 법</div>
+ <h2>설명이 두루뭉술하면<br><span class="b">안 불려 나와요</span></h2>
+ <div class="memo">이름: <u>review-weekly-report</u><br>· 동사로 시작, 소문자-하이픈<br>설명: 무엇을 하는지 + <u>"이럴 때 사용"</u><br>· <s>보고서 도우미</s> → 주간 보고서를<br>&nbsp;&nbsp;양식 기준으로 검토할 때 사용</div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">그대로 복사하는 지침</div>
+ <h2>지침은 <span class="b">요약표</span>처럼</h2>
+ <div class="memo" style="font-size:33px">"너는 [회사명]의 주간 보고서 검토자다.<br>결론 → 변화 → 수치 출처 → 다음 계획 순서로 확인하고, 결과는 표로 낸다.<br><u>수치가 없으면 추측하지 말고<br>'확인 필요'로 표시한다.</u>"</div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">주의할 점</div>
+ <h2>공유 전에<br><span class="b">꼭 확인</span></h2>
+ <div class="memo">☐ 공유하면 <u>지침·첨부 파일</u>도 다 보임<br>☐ Viewer / Editor 권한 구분<br>☐ 개인정보는 [거래처명]으로 바꾸기<br>☐ AI 검토 결과도 사람이 최종 확인</div>
+ <p class="save">👉 저장해 두고 스킬 만들 때 꺼내 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 8</span></div></section>
+
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">반복 업무,<br><span class="hl">시스템으로 바꿀 때</span>가<br>됐다면 상담하세요</h2>
+ <p class="lead">솔컴바인 · 업무 시스템 개발<br>공동대표가 직접 상담합니다.</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">8 / 8</span></div></section>
+</body></html>
