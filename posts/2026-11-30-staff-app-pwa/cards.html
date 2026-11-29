@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/pop.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body>
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">직원용 앱 개발</div>
+ <h1>직원 앱 오픈 첫 주,<br><span class="b">터지는 문제</span><br>6가지</h1>
+ <p class="lead">2027년 도입 전에 정해 두면<br>대부분 막을 수 있어요.</p>
+<div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 7 →</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">월요일 아침 단톡방</div>
+ <h2>"앱 설치가<br><span class="b">안 된대요</span>"</h2>
+ <div class="chat"><div class="who">현장 팀장</div><div class="q">링크 보냈는데 홈 화면 추가가 안 보인대요 😥</div><div class="who r">전산 담당</div><div class="a">메신저 안에서 열면 그래요. 사파리·크롬으로 다시 열어 주세요</div><div class="q">그걸 직원 20명한테 다 설명해요?</div></div>
+<div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 7</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">수요일 오후</div>
+ <h2>"지하라 사진이<br><span class="b">안 올라가요</span>"</h2>
+ <div class="chat"><div class="who">현장 직원</div><div class="q">보고 버튼 눌렀는데 계속 빙글빙글 돌다 꺼졌어요</div><div class="who r">관리자</div><div class="a">접수 목록엔 없네요… 다시 찍어 주실래요?</div><div class="q">현장 이미 떠났는데요 🙃</div></div>
+<div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 7</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">금요일 퇴근 전</div>
+ <h2>"퇴사자가 아직<br><span class="b">로그인돼요</span>"</h2>
+ <div class="chat"><div class="who">경영지원</div><div class="q">지난달 그만둔 분 폰에 앱이 그대로래요</div><div class="who r">대표</div><div class="a">계정 정지는 누가 하죠? 버튼이 있긴 해요?</div><div class="q">아이폰 직원은 알림도 안 온대요…</div></div>
+<div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 7</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">미리 정할 6가지</div>
+ <h2>개발 전에<br><span class="b">이것부터</span> 적으세요</h2>
+ <div class="list" style="gap:16px;margin-top:36px"><div class="item" style="padding:22px 30px;font-size:33px"><i>1</i>앱 방식 — PWA인지 스토어 앱인지</div><div class="item" style="padding:22px 30px;font-size:33px"><i>2</i>역할별 권한 — 직원·팀장·관리자</div><div class="item" style="padding:22px 30px;font-size:33px"><i>3</i>신호 약한 곳 — 임시 저장·재전송</div><div class="item" style="padding:22px 30px;font-size:33px"><i>4</i>계정 — 발급·정지·분실 처리</div><div class="item" style="padding:22px 30px;font-size:33px"><i>5</i>알림 — 알림톡인지 푸시인지</div><div class="item" style="padding:22px 30px;font-size:33px"><i>6</i>도입 순서 — 한 팀 먼저</div></div>
+<div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 7</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">2027년 도입 순서</div>
+ <h2>한 번에 전 직원 말고<br><span class="b">한 팀부터</span></h2>
+ <div class="steps"><div>① 직원별 화면 목록 적기</div><i>↓</i><div>② 꼭 필요한 1차 범위 확정</div><i>↓</i><div>③ 한 팀이 먼저 써 보기</div><i>↓</i><div>④ 고쳐서 전체로 확대</div></div>
+ <p class="save">👉 저장해 두고 개발 회의 때 꺼내 보세요</p>
+<div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 7</span></div></section>
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">현장에서 진짜 쓰는<br><span class="hl">직원용 앱</span>,<br>같이 정리해 드려요</h2>
+ <p class="lead">솔컴바인 · 공동대표가 직접 상담하고<br>개발부터 운영까지 책임집니다.</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <p class="note">동료 담당자에게도 공유해 주세요.</p>
+<div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 7</span></div></section>
+</body></html>
