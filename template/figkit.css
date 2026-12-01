@@ -1,0 +1,102 @@
+/* 설명 그림 키트 v2 — 스킨(.k1~.k6) × 그림 종류(10종). section.f 하나 = 그림 한 장(1080x720) */
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fff;font-family:'Noto Sans CJK KR',sans-serif;word-break:keep-all}
+.f{width:1080px;height:720px;position:relative;overflow:hidden;padding:54px 64px;display:flex;flex-direction:column;
+  --ac:#2563eb;--ac2:#f59e0b;--bg:#f6f8fb;--ink:#1c2738;--sub:#5b6878;--card:#fff;--line:#e3e8ef;--r:18px;--head:'Noto Sans CJK KR',sans-serif;
+  background:var(--bg);color:var(--ink)}
+/* 스킨 */
+.k1{--bg:#f6f8fb}                                                            /* 밝은 카드 */
+.k2{--bg:#0f172a;--ink:#f1f5f9;--sub:#94a3b8;--card:#1e293b;--line:#334155}  /* 다크 */
+.k3{--bg:#fff;--card:#fff;--line:#1c2738;--r:0px}                            /* 굵은 선 · 각진 */
+.k3 .card,.k3 .st,.k3 .cell,.k3 .stat,.k3 .q{border-width:3px!important;box-shadow:6px 6px 0 var(--ink)}
+.k4{--ac2:#c2410c;--bg:#fbf6ec;--card:#fffdf7;--line:#e8dcc4;--head:'Noto Serif CJK KR',serif} /* 종이 · 명조 */
+.k4:before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(transparent 0 39px,rgba(180,150,100,.12) 39px 40px);pointer-events:none}
+.k5{--bg:var(--ac);--ink:#fff;--sub:rgba(255,255,255,.82);--card:rgba(255,255,255,.14);--line:rgba(255,255,255,.28)} /* 컬러 블록 */
+.k6{--bg:#fff;--card:#f4f6f9;--line:transparent;--r:28px}                   /* 미니멀 · 둥근 */
+.k6 .kicker{background:var(--ac);color:#fff!important;padding:4px 14px;border-radius:99px;display:inline-block;align-self:flex-start}
+/* 공통 머리 */
+.f .kicker{font-size:22px;font-weight:700;color:var(--ac);letter-spacing:.5px;position:relative}
+.k5 .kicker{color:#fff;opacity:.9}
+.f h3{font-family:var(--head);font-size:40px;font-weight:800;margin-top:8px;letter-spacing:-1px;line-height:1.3;position:relative}
+.f h3 em{font-style:normal;color:var(--ac2)}
+.f .src{position:absolute;left:64px;bottom:24px;font-size:16px;color:var(--sub);opacity:.8}
+.f .brand{position:absolute;right:64px;bottom:22px;font-size:18px;font-weight:700;color:var(--sub);opacity:.8}
+.f .body{flex:1;display:flex;flex-direction:column;justify-content:center;margin-bottom:28px;position:relative}
+/* 좌우 분할 레이아웃: 제목 왼쪽, 그림 오른쪽 */
+.f.side{flex-direction:row;gap:44px;align-items:center}
+.f.side .head{width:330px;flex:none}
+.f.side .head h3{font-size:44px}
+.f.side .head p{font-size:21px;color:var(--sub);margin-top:16px;line-height:1.55}
+.f.side .body{margin:0;align-self:stretch}
+/* ① 흐름도 */
+.flow{display:flex;align-items:stretch}
+.flow .st{flex:1;background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:24px 16px;text-align:center}
+.flow .st b{display:block;width:48px;height:48px;line-height:48px;margin:0 auto 12px;border-radius:50%;background:var(--ac);color:#fff;font-size:22px}
+.k5 .flow .st b{background:#fff;color:var(--ac)}
+.flow .st .t{font-size:24px;font-weight:800}
+.flow .st .d{font-size:19px;color:var(--sub);margin-top:8px;line-height:1.45}
+.flow .ar{width:38px;display:flex;align-items:center;justify-content:center;font-size:30px;color:var(--ac);font-weight:800}
+.k5 .flow .ar{color:#fff}
+/* ② 전/후 비교 */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.cmp .card{border-radius:var(--r);padding:28px 32px;background:var(--card);border:2px solid var(--line)}
+.cmp .good{border-color:var(--ac)}
+.cmp h4{font-size:27px;font-weight:800;margin-bottom:14px}
+.cmp .bad h4{color:#e0563b}.cmp .good h4{color:var(--ac)}
+.k5 .cmp .good h4,.k5 .cmp .bad h4{color:#fff}
+.cmp li{list-style:none;font-size:22px;line-height:1.5;margin-bottom:10px;padding-left:32px;position:relative}
+.cmp .bad li:before{content:'✕';position:absolute;left:0;color:#e04848;font-weight:800}
+.cmp .good li:before{content:'✓';position:absolute;left:0;color:#16a34a;font-weight:800}
+/* ③ 4칸 정리 */
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid4 .cell{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:20px 24px;font-size:22px;line-height:1.45}
+.grid4 .cell b{display:block;font-size:25px;color:var(--ac);margin-bottom:4px}
+.k5 .grid4 .cell b{color:#fff}
+.grid4 .cell .ic{font-size:30px;float:right;margin-left:8px}
+/* ④ 계층 */
+.layers{display:grid;gap:12px}
+.layers .card{display:flex;align-items:center;gap:20px;background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:16px 24px;font-size:22px}
+.layers .card b{min-width:180px;font-size:24px;color:var(--ac)}
+/* ⑤ 타임라인(가로) */
+.tl{position:relative;display:flex;justify-content:space-between;padding-top:70px}
+.tl:before{content:'';position:absolute;left:20px;right:20px;top:92px;height:6px;border-radius:3px;background:var(--ac);opacity:.3}
+.tl .pt{flex:1;text-align:center;position:relative;padding:0 8px}
+.tl .pt .dt{position:absolute;top:-70px;left:0;right:0;font-size:24px;font-weight:800;color:var(--ac)}
+.tl .pt i{display:block;width:30px;height:30px;margin:8px auto 18px;border-radius:50%;background:var(--bg);border:6px solid var(--ac)}
+.tl .pt.now i{background:var(--ac2);border-color:var(--ac2);transform:scale(1.25)}
+.tl .pt .t{font-size:23px;font-weight:800}
+.tl .pt .d{font-size:18px;color:var(--sub);margin-top:6px;line-height:1.45}
+/* ⑥ 2x2 매트릭스 */
+.mx{display:grid;grid-template-columns:60px 1fr 1fr;grid-template-rows:1fr 1fr 44px;gap:12px;height:100%}
+.mx .ya{grid-row:1/3;writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;font-size:20px;font-weight:700;color:var(--sub)}
+.mx .xa{grid-column:2/4;text-align:center;font-size:20px;font-weight:700;color:var(--sub)}
+.mx .q{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:18px 22px;font-size:20px;line-height:1.45}
+.mx .q b{display:block;font-size:24px;margin-bottom:4px}
+.mx .q.hot{background:var(--ac);color:#fff;border-color:var(--ac)}
+.k5 .mx .q.hot{background:#fff;color:var(--ac)}
+/* ⑦ 큰 숫자 카드 */
+.stats{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:20px}
+.stats .stat{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:30px 26px}
+.stats .stat .n{font-family:var(--head);font-size:76px;font-weight:800;color:var(--ac);line-height:1}
+.k5 .stats .stat .n{color:#fff}
+.stats .stat .n small{font-size:30px;margin-left:4px}
+.stats .stat .t{font-size:24px;font-weight:800;margin-top:14px}
+.stats .stat .d{font-size:19px;color:var(--sub);margin-top:6px;line-height:1.45}
+/* ⑧ 체크리스트 카드 */
+.ck{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:26px 34px;columns:2;column-gap:40px}
+.ck li{list-style:none;font-size:25px;line-height:1.5;padding:14px 0 14px 44px;position:relative;break-inside:avoid}
+.ck li:before{content:'';position:absolute;left:0;top:11px;width:26px;height:26px;border:3px solid var(--ac);border-radius:6px}
+.ck li.on:before{background:var(--ac)}
+.ck li.on:after{content:'✓';position:absolute;left:6px;top:7px;color:#fff;font-weight:800;font-size:20px}
+/* ⑨ 질문-답 말풍선 */
+.qa{display:grid;gap:16px}
+.qa .q,.qa .a{max-width:78%;padding:18px 26px;border-radius:24px;font-size:23px;line-height:1.45}
+.qa .q{background:var(--card);border:2px solid var(--line);border-top-left-radius:6px}
+.qa .a{justify-self:end;background:var(--ac);color:#fff;border-top-right-radius:6px;font-weight:600}
+.k5 .qa .a{background:#fff;color:var(--ac)}
+/* ⑩ 깔때기·단계 막대 */
+.fun{display:grid;gap:10px;justify-items:center}
+.fun div{height:84px;border-radius:14px;background:var(--ac);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 30px;font-size:23px;font-weight:700}
+.fun div span{font-weight:400;opacity:.9;font-size:19px}
+.fun div:nth-child(1){width:100%}.fun div:nth-child(2){width:86%;opacity:.88}.fun div:nth-child(3){width:72%;opacity:.76}.fun div:nth-child(4){width:58%;opacity:.66}
+.k5 .fun div{background:#fff;color:var(--ac)}
