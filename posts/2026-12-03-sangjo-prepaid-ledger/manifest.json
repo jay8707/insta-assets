@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-03-sangjo-prepaid-ledger",
+ "caption": "상조 선수금 관리, 월말마다 합계가 안 맞는다면 원장 구조부터 보세요.\n\n✔ 회원·계약 원장은 하나로 (회원번호·계약번호 분리)\n✔ 납입은 월 합계가 아니라 회차 단위로, 취소도 이력으로\n✔ 지난 기준일 선수금도 다시 계산되는지\n✔ 보전 기관 금액과 월 대사, 차이는 계약 단위로\n✔ 해약·행사 처리일과 산정 근거 연결\n✔ 금액 수정 권한 분리 + 변경 이력 자동 기록\n\n👉 저장해 두고 월말 마감 때 꺼내 보세요. 관리팀 동료에게도 공유해 주세요.\n\n자세한 내용은 블로그에 정리해 두었어요. 프로필 링크에서 확인하실 수 있습니다.\n\n솔컴바인 — 공동대표가 직접 상담·기획하고 개발부터 운영까지 책임지는 업무 시스템 개발 회사\n📞 1800-8477 · solcombine.com\n\n#솔컴바인 #상조ERP #상조선수금 #상조회사관리 #선수금관리",
+ "fb_caption": "상조 선수금 관리, 월말마다 합계가 안 맞는다면 원장 구조부터 보세요.\n\n✔ 회원·계약 원장은 하나로 (회원번호·계약번호 분리)\n✔ 납입은 월 합계가 아니라 회차 단위로, 취소도 이력으로\n✔ 지난 기준일 선수금도 다시 계산되는지\n✔ 보전 기관 금액과 월 대사, 차이는 계약 단위로\n✔ 해약·행사 처리일과 산정 근거 연결\n✔ 금액 수정 권한 분리 + 변경 이력 자동 기록\n\n👉 저장해 두고 월말 마감 때 꺼내 보세요. 관리팀 동료에게도 공유해 주세요.\n\n자세한 내용은 블로그에 정리해 두었어요 👉 https://blog.naver.com/solcombine\n\n솔컴바인 — 공동대표가 직접 상담·기획하고 개발부터 운영까지 책임지는 업무 시스템 개발 회사\n📞 1800-8477 · solcombine.com\n\n#솔컴바인 #상조ERP #상조선수금 #상조회사관리 #선수금관리",
+ "link": "https://solcombine.com/serp/features",
+ "theme": "paper",
+ "format": "F3",
+ "files": [
+  {"media_type": "IMAGE", "image_url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-03-sangjo-prepaid-ledger/01.jpg"},
+  {"media_type": "IMAGE", "image_url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-03-sangjo-prepaid-ledger/02.jpg"},
+  {"media_type": "IMAGE", "image_url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-03-sangjo-prepaid-ledger/03.jpg"},
+  {"media_type": "IMAGE", "image_url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-03-sangjo-prepaid-ledger/04.jpg"},
+  {"media_type": "IMAGE", "image_url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-03-sangjo-prepaid-ledger/05.jpg"},
+  {"media_type": "IMAGE", "image_url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-03-sangjo-prepaid-ledger/06.jpg"},
+  {"media_type": "IMAGE", "image_url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-03-sangjo-prepaid-ledger/07.jpg"}
+ ],
+ "fb_photos": [
+  {"type": "url", "url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-03-sangjo-prepaid-ledger/01.jpg"},
+  {"type": "url", "url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-03-sangjo-prepaid-ledger/02.jpg"},
+  {"type": "url", "url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-03-sangjo-prepaid-ledger/03.jpg"},
+  {"type": "url", "url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-03-sangjo-prepaid-ledger/04.jpg"},
+  {"type": "url", "url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-03-sangjo-prepaid-ledger/05.jpg"},
+  {"type": "url", "url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-03-sangjo-prepaid-ledger/06.jpg"},
+  {"type": "url", "url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-03-sangjo-prepaid-ledger/07.jpg"}
+ ]
+}
