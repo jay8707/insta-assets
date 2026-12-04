@@ -1,0 +1,87 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/pop.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body>
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">외주 개발</div>
+ <h1>잔금 주기 전<br><span class="b">검수 6가지</span></h1>
+ <p class="lead">화면만 보고 인수하면<br>오픈 뒤에 막힙니다.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 7 →</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">납품 전날, 이런 대화</div>
+ <h2>"다 됐다는데<br><span class="b">뭘 봐야 하죠?</span>"</h2>
+ <div class="chat">
+  <div class="who">대표</div><div class="q">내일 납품이래요. 검수는 뭘 봐요?</div>
+  <div class="who r">실무 담당</div><div class="a">음… 화면 다 나왔으니 된 거 아닐까요?</div>
+  <div class="who">대표</div><div class="q">잔금 나가면 끝인데, 기준이 없네요 😥</div>
+ </div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">01 · 02 기준과 창구</div>
+ <h2>검수 기준은<br><span class="b">계약할 때</span> 적어요</h2>
+ <div class="ba">
+  <div class="before" style="font-size:33px;line-height:1.9;padding:40px 28px"><h4>✕ 이렇게 하면</h4>"주문 등록 기능"<br>각자 개발사에 수정 요청<br>납품일에 처음 확인</div>
+  <div class="after" style="font-size:33px;line-height:1.9;padding:40px 28px"><h4>✓ 이렇게</h4>"저장하면 재고 차감"<br>요청 창구는 한 명<br>기준표를 계약서에 첨부</div>
+ </div>
+ <p class="lead" style="font-size:36px;margin-top:56px">💡 기준표는 계약서 부속 문서로 붙여 두세요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">03 · 04 점검과 테스트</div>
+ <h2>시안 확인은<br><span class="b">인수가 아니에요</span></h2>
+ <div class="ba">
+  <div class="before" style="font-size:33px;line-height:1.9;padding:40px 28px"><h4>✕ 이렇게 하면</h4>화면 있으니 승인<br>샘플 3건으로 테스트<br>정상 흐름만 확인</div>
+  <div class="after" style="font-size:33px;line-height:1.9;padding:40px 28px"><h4>✓ 이렇게</h4>시안·최종 검수 구분<br>실제 데이터로 시험<br>빈칸·권한·취소까지</div>
+ </div>
+ <p class="lead" style="font-size:36px;margin-top:56px">💡 실제 거래처·품목 데이터 일부로<br>업무 순서대로 눌러 보세요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">05 · 06 통보와 인계</div>
+ <h2>문제는 서면으로,<br><span class="b">인계는 직접 접속</span>까지</h2>
+ <div class="ba">
+  <div class="before" style="font-size:33px;line-height:1.9;padding:40px 28px"><h4>✕ 이렇게 하면</h4>전화로 "이거 이상해요"<br>새 요구도 같이 요청<br>계정은 개발사 명의</div>
+  <div class="after" style="font-size:33px;line-height:1.9;padding:40px 28px"><h4>✓ 이렇게</h4>결과를 메일로 통보<br>보완과 새 요구 분리<br>회사 명의 계정·권한</div>
+ </div>
+ <p class="lead" style="font-size:36px;margin-top:56px">💡 합격 뒤 오류는 보통<br>하자보수 조항으로 다룹니다.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">인수 전 마지막 메모</div>
+ <h2>이 메모만 <span class="b">채우면 OK</span></h2>
+ <div class="memo">☐ 기능별 <u>완료 기준표</u><br>☐ 직책별 테스트 계정<br>☐ 불합격 내용 메일로 통보<br>☐ 소스·서버·도메인 회사 명의<br>☐ 하자보수 기간·범위 확인<br><s>☐ 화면만 보고 잔금 지급</s></div>
+ <p class="save">👉 저장해 두고 납품 받는 날 꺼내 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 7</span></div></section>
+
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">검수 기준부터<br>운영까지 <span class="hl">한 팀이</span><br>책임집니다</h2>
+ <p class="lead">솔컴바인 · 공동대표가 직접 상담하고<br>개발부터 운영까지 맡습니다.</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <p class="note">동료에게 공유해 함께 검수 기준을 세워 보세요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 7</span></div></section>
+</body></html>
