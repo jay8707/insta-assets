@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/night.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body style="word-break:keep-all">
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">AI 업무 활용법</div>
+ <h1>미팅 후 할 일<br><span class="b">3가지</span>,<br>Zapier에 맡기기</h1>
+ <p class="lead">메모 정리 · 시트 기록 · 후속 메일 초안<br>AI 자동화로 한 번에 이어 보세요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 7 →</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">미팅 다녀온 날 메모</div>
+ <h2>후속 메일은<br><span class="b">또 내일로…</span></h2>
+ <div class="memo" style="font-size:38px">☐ [거래처 A] 자료 보내기 (어제까지…)<br>☐ [거래처 B] 다음 미팅 날짜?<br><s>☐ 시트에 정리하기</s> → 못 함<br><u>메모는 수첩·메신저에 흩어짐</u></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 7</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">업무 흐름 5단계</div>
+ <h2>폼 하나로<br><span class="b">메일 초안까지</span></h2>
+ <div class="steps"><div>① 폼에 메모 입력 (New Form Response)</div><i>↓</i><div>② AI가 칸별 정리 (Output Fields)</div><i>↓</i><div>③ 긴급 건만 팀장 알림 (Paths)</div><i>↓</i><div>④ 구글 시트에 한 줄 기록</div><i>↓</i><div>⑤ 지메일 초안 생성 (Create Draft)</div></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 7</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">AI 단계에 넣을 지침</div>
+ <h2>이렇게 적어 두면<br><span class="b">결과가 고릅니다</span></h2>
+ <div class="memo">"메모에 적힌 내용만 쓸 것.<br>없는 정보는 <u>'확인 필요'</u>로 적을 것.<br>금액·날짜는 그대로, <u>추측 금지</u>.<br>긴급도는 높음/보통/낮음 중 하나."</div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 7</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">켜기 전 체크</div>
+ <h2>자동화 전에<br><span class="b">이것만</span> 확인</h2>
+ <div class="memo">☐ 메일은 초안으로, <u>발송은 사람이</u><br>☐ 지메일·시트 연결은 최소 권한<br>☐ 플랜에서 AI 단계·Paths 가능?<br><s>☐ 바로 Send Email로 자동 발송</s></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 7</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">알고 쓰면 덜 틀려요</div>
+ <h2>AI 단계가<br><span class="b">못 하는 것</span></h2>
+ <div class="list"><div class="item x"><i>✕</i>웹사이트·URL 내용 가져오기</div><div class="item x"><i>✕</i>지난 실행 내용 기억하기</div><div class="item v"><i>✓</i>숫자·계약 내용은 사람이 확인</div></div>
+ <p class="save">👉 저장해 두고 자동화 만들 때 꺼내 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 7</span></div></section>
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">반복 업무,<br><span class="hl">시스템으로 바꿀 때</span>가<br>됐다면 상담하세요</h2>
+ <p class="lead">솔컴바인 · 업무 시스템 개발<br>공동대표가 직접 상담합니다.</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <p class="note">Zapier 공식 도움말(2026년 12월) 기준 · 플랜에 따라 다를 수 있어요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 7</span></div></section>
+</body></html>
