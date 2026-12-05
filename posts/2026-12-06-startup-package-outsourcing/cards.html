@@ -1,0 +1,72 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/blue.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body style="word-break:keep-all">
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">정부지원금 개발</div>
+ <h1>지원금으로<br>외주 줄 때<br><span class="b">놓치는 4가지</span></h1>
+ <p class="lead">창업패키지 외주용역비,<br>계약 전에 이것부터 확인하세요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 7 →</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">협약 직후, 흔한 대화</div>
+ <h2>"2천만 원<br><span class="b">안 넘죠?</span>"</h2>
+ <div class="chat">
+  <div class="who">대표</div><div class="q">견적이 2천만 원 안쪽이라 심의 없이 바로 계약해도 되죠?</div>
+  <div class="who r">경영지원 담당</div><div class="a">부가세 포함 금액으로 보셨어요? 🤔</div>
+  <div class="who">대표</div><div class="q">아… 공급가액만 봤어요.</div>
+ </div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 7</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">퀴즈 1</div>
+ <h2>2천만 원 기준,<br><span class="b">무엇으로</span> 계산할까?</h2>
+ <div class="quiz"><div><span>A</span>공급가액</div><div><span>B</span>부가세 포함 금액</div><div><span>C</span>선금 금액</div><div><span>D</span>계약금만</div></div>
+ <p class="lead" style="font-size:32px">정답은 다음 장에서 👉</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 7</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">퀴즈 1 정답</div>
+ <h2>기준은<br><span class="b">부가세 포함</span>입니다</h2>
+ <div class="quiz"><div class="ok"><span>B</span>부가세 포함 금액</div></div>
+ <div class="list"><div class="item"><i>1</i>2천만 원 초과 → 소위원회 사전 심의</div><div class="item"><i>2</i>2인 이상에게 받은 견적서 제출</div><div class="item x"><i>!</i>심의 전에 계약금부터 보내지 마세요</div></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 7</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">퀴즈 2</div>
+ <h2>선금은<br><span class="b">얼마까지</span> 줄 수 있을까?</h2>
+ <div class="quiz"><div><span>A</span>제한 없음</div><div class="ok"><span>B</span>전체 용역비의 50% 이하</div><div><span>C</span>잔금보다 많게</div></div>
+ <p class="lead" style="font-size:34px">선금 500만 원 이상이면 선금보증보험증권,<br>미만이면 각서. 나눠 주면 회차마다 받아요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 7</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">계약 전 메모</div>
+ <h2>도장 찍기 전<br><span class="b">이것만</span> 체크</h2>
+ <div class="memo">☐ 업종·비슷한 제작 경험 확인<br>☐ <u>재하청 없이 직접 개발</u>하는 곳<br>☐ 과업지시서에 화면·결과물 적기<br>☐ 용역 종료일 ≤ 협약 종료일<br><s>☐ 협약 전에 계약부터</s></div>
+ <p class="save">👉 저장해 두고 협약 뒤 꺼내 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 7</span></div></section>
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">협약기간 안에 끝나는<br><span class="hl">시스템·앱 개발</span>,<br>미리 상의하세요</h2>
+ <p class="lead">솔컴바인 · 공동대표가 직접 상담하고,<br>재하청 없이 개발부터 운영까지 책임집니다.</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <p class="note">2026년 통합관리지침(제14차) 기준 · 내년 기준은 공고문·협약서 확인</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 7</span></div></section>
+</body></html>
