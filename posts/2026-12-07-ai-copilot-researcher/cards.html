@@ -1,0 +1,94 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/paper.css">
+<style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body style="word-break:keep-all">
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">AI 업무 활용법</div>
+ <h1>시장조사 초안,<br><span class="b">리서처</span>에<br>맡기는 5단계</h1>
+ <p class="lead">Microsoft 365 Copilot 리서처로<br>2027 사업계획서 시장 분석까지</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 8 →</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">사업계획서 쓰는 날</div>
+ <h2>시장 분석 칸,<br><span class="b">이렇게 채우셨죠?</span></h2>
+ <div class="memo">☐ 검색창 열기 × 30번<br>☐ 기사·보고서 탭 20개<br>☐ <s>출처 어디였더라…</s><br>☐ 숫자 기준 연도 제각각<br>☐ <u>정리만 하다 하루 끝</u></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">01 · 무엇이 다른가</div>
+ <h2>일반 채팅 vs<br><span class="b">리서처</span></h2>
+ <div class="ba">
+  <div class="before"><h4>일반 채팅</h4>빠른 질문·답변<br>짧은 답 위주<br>출처는 상황마다</div>
+  <div class="after"><h4>리서처</h4>여러 단계로 조사<br>소제목·차트 보고서<br>출처 목록 포함</div>
+ </div>
+ <p class="lead" style="font-size:30px">대신 시간이 더 걸려요. 급한 질문은 일반 채팅으로.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">02 · 범위 정하기</div>
+ <h2>요청문은<br><span class="b">범위부터</span></h2>
+ <div class="ba">
+  <div class="before"><h4>막연하게</h4>"○○ 시장 조사해 줘"<br>→ 넓고 얕은 결과</div>
+  <div class="after"><h4>범위 지정</h4>웹 / 회사 자료 / 둘 다<br>지역·기간·고객층<br>→ 좁고 정확한 결과</div>
+ </div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">03 · 복사해 쓰는 지침</div>
+ <h2>숫자에는<br><span class="b">출처와 연도</span>를</h2>
+ <div class="big"><div class="cap" style="margin-top:0;font-size:36px">“모든 숫자에 출처와 기준 연도를 붙이고, 출처 없는 추정은 ‘추정’이라고 표시해. 결과는 시장 규모 → 고객 문제 → 경쟁사 → 규제 → 확인 필요 항목 순서로.”</div></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">04 · 사람이 검증</div>
+ <h2>보고서는<br><span class="b">초안</span>일 뿐</h2>
+ <div class="ba">
+  <div class="before"><h4>그대로 붙이기</h4>링크 안 열어 봄<br>오래된 숫자<br>기사 속 숫자</div>
+  <div class="after"><h4>검증 후 옮기기</h4>원문과 숫자 대조<br>최신 연도로 교체<br>공공 통계로 인용</div>
+ </div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">한눈에 보는 흐름</div>
+ <h2>리서처 <span class="b">5단계</span></h2>
+ <div class="steps">
+  <div>① 자료를 OneDrive·노트북에 정리</div><i>↓</i>
+  <div>② 범위 지정: 웹 / 회사 자료 / 둘 다</div><i>↓</i>
+  <div>③ 지침 + 확인 질문에 답하기</div><i>↓</i>
+  <div>④ 소제목·출처가 달린 보고서</div><i>↓</i>
+  <div>⑤ 원문 대조 후 사업계획서에</div>
+ </div>
+ <p class="save">👉 저장해 두고 사업계획서 쓸 때 꺼내 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 8</span></div></section>
+
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">반복 업무,<br><span class="hl">시스템으로</span><br>바꿀 때가 됐다면</h2>
+ <p class="lead">솔컴바인 · 업무 시스템 개발 · 공동대표가 직접 상담</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <p class="note">2026년 12월 Microsoft 공식 도움말 기준 · 플랜·설정에 따라 다를 수 있어요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">8 / 8</span></div></section>
+</body></html>
