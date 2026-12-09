@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/blue.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body>
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">AI 업무 활용법</div>
+ <h1>클로드 팀 플랜,<br>관리자가 먼저 볼<br><span class="b">6곳</span></h1>
+ <p class="lead">2027년 2월 1일, 별도 Cowork 환경 종료 전<br>설정부터 점검하세요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 7 →</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">도입 첫 주, 이런 메모 있나요?</div>
+ <div class="memo">☑ 팀 플랜 결제 완료<br>☑ 직원 초대 완료<br>☐ <s>설정은 나중에…</s><br>☐ <u>커넥터는 누가 켰지?</u><br>☐ <u>대화 공유는 어디까지?</u></div>
+ <p class="lead">기본값 그대로 두면 아무도 모르는<br>설정이 생기기 쉬워요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">01 · 02</div>
+ <h2>역할과 <span class="b">기능 메뉴</span>부터</h2>
+ <div class="memo">☐ 주 소유자 1명 · 소유자 · 관리자 정리<br>☐ 초대 링크가 밖으로 돌지 않는지<br>☐ 기능: 채팅·Cowork 통합, 코드 실행<br>☐ 직원에게 <u>"/export"로 Cowork 작업 보관</u> 안내</div>
+ <p class="lead" style="font-size:30px">메뉴: 조직 설정 &gt; 멤버 · 기능</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">전체 흐름</div>
+ <h2>관리자 점검은<br><span class="b">이 순서로</span></h2>
+ <div class="steps"><div>① 역할 — 소유자·관리자·멤버</div><i>↓</i><div>② 기능 — 통합 환경·코드 실행</div><i>↓</i><div>③ 커넥터 — 허용 목록·도구 권한</div><i>↓</i><div>④ 데이터 — 공유·채팅 평가</div><i>↓</i><div>⑤ 사용량 한도 + 사내 공지</div></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">03</div>
+ <h2>커넥터는<br><span class="b">도구별로</span> 잠그기</h2>
+ <div class="memo">✅ 검색·읽기 → <u>항상 허용</u><br>✋ 메일 보내기·일정 만들기 → <u>항상 묻기</u><br>⛔ 삭제·안 쓰는 도구 → <u>차단</u></div>
+ <p class="lead" style="font-size:32px">이 설정은 조직 전체에 적용되고 직원이 바꿀 수 없어요. Claude는 직원이 원래 가진 권한만큼만 접근해요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">그대로 쓰는 지침 예시</div>
+ <h2>사내 AI 사용 기준<br><span class="b">도우미</span> 만들기</h2>
+ <div class="memo" style="font-size:31px;line-height:1.65">"너는 [회사명]의 사내 AI 사용 기준<br>도우미다. 지식에 올린 기준 문서 안에서만<br>답하고, 없는 내용은 <u>[담당자명]에게 문의</u>하라고<br>안내한다. 개인정보·계약 금액은<br>입력하지 말라고 먼저 알린다."</div>
+ <p class="save">👉 저장해 두고 도입 첫 주에 꺼내 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 7</span></div></section>
+
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">반복 업무, <span class="hl">시스템으로</span><br>바꿀 때가 됐다면</h2>
+ <p class="lead">솔컴바인 · 업무 시스템 개발<br>공동대표가 직접 상담합니다.</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <p class="note">2026년 12월 Anthropic 공식 도움말 기준. 플랜·설정에 따라 다를 수 있어요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 7</span></div></section>
+</body></html>
