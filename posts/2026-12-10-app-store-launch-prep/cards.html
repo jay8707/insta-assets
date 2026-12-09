@@ -1,0 +1,87 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/pop.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body>
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">앱 개발</div>
+ <h1>앱 다 만들고<br><span class="b">출시 못 한</span><br>6가지 이유</h1>
+ <p class="lead">2027년 오픈일을 지키려면<br>개발 밖 준비를 같이 하세요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 7 →</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">이런 적 있나요?</div>
+ <div class="chat">
+  <div class="who">대표</div><div class="q">앱 다 됐다면서요?<br>왜 아직 스토어에 없어요?</div>
+  <div class="who r">담당자</div><div class="a">회사 계정 인증이<br>아직 안 끝났어요…</div>
+  <div class="who">대표</div><div class="q">그건 언제 끝나는데요? 😥</div>
+ </div>
+ <p class="lead">개발은 끝났는데 스토어 등록 준비가<br>안 돼 있는 경우, 생각보다 흔해요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">01 · 02</div>
+ <h2>개발자 계정은<br><span class="b">회사 명의</span>로 먼저</h2>
+ <div class="ba">
+  <div class="before"><h4>✕ 개인 계정</h4>개발사·직원 명의<br>담당 바뀌면 권한 꼬임<br>옮기려면 이전 절차</div>
+  <div class="after"><h4>✓ 조직 계정</h4>계정 주인은 회사<br>D-U-N-S 번호 먼저 신청<br>영문 회사명 통일</div>
+ </div>
+ <p class="lead" style="font-size:32px">구글은 D-U-N-S 신청에 최대 30일이 걸릴 수 있다고 안내해요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">03 · 04</div>
+ <h2>심사자가<br><span class="b">들어가 볼 수</span> 있게</h2>
+ <div class="ba">
+  <div class="before"><h4>✕ 그냥 제출</h4>로그인 막혀<br>기능 확인 불가<br>방침 주소 없음</div>
+  <div class="after"><h4>✓ 준비해 제출</h4>심사용 데모 계정<br>인증 통과 메모<br>개인정보처리방침</div>
+ </div>
+ <p class="lead" style="font-size:32px">애플은 로그인이 필요한 기능이 있으면 유효한 데모 계정을 달라고 안내해요. 빠지면 심사가 늦어질 수 있어요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">05</div>
+ <h2>직원용 앱이라면<br><span class="b">스토어가 꼭</span> 필요할까?</h2>
+ <div class="ba">
+  <div class="before"><h4>스토어 앱</h4>고객이 검색해<br>내려받는 앱<br>계정·심사 필요</div>
+  <div class="after"><h4>웹앱(PWA)</h4>직원·현장용<br>링크로 설치<br>스토어 등록 없이</div>
+ </div>
+ <p class="lead" style="font-size:32px">"누가, 어떤 경로로 설치하나"부터 한 줄로 적어 보세요. 필요한 준비가 확 줄 수 있어요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">06</div>
+ <h2>오픈일에서<br><span class="b">거꾸로</span> 세기</h2>
+ <div class="steps"><div>① D-U-N-S·조직 계정</div><i>↓</i><div>② 개인정보처리방침·화면 확정</div><i>↓</i><div>③ 직원 테스트</div><i>↓</i><div>④ 심사 제출 → 오픈</div></div>
+ <p class="save">👉 저장해 두고 앱 일정 회의 때 꺼내 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 7</span></div></section>
+
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">개발부터 <span class="hl">출시·운영</span>까지<br>한 팀이 책임집니다</h2>
+ <p class="lead">솔컴바인 · 공동대표가 직접 상담하고<br>직원용 앱·고객용 앱을 만듭니다.</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <p class="note">구글 플레이 콘솔·Apple Developer 공식 도움말(2026년 12월) 기준</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 7</span></div></section>
+</body></html>
