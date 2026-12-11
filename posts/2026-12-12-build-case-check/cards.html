@@ -1,0 +1,67 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/night.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body>
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">구축 사례 확인법</div>
+ <h1>개발사 고르기 전,<br><span class="b">사례에서 볼<br>6가지</span></h1>
+ <p class="lead">포트폴리오가 다 비슷해 보일 때<br>미팅에서 그대로 물어보세요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 7 →</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">이런 상황, 익숙하죠</div>
+ <h2>소개서는 받았는데<br><span class="b">비교가 안 돼요</span></h2>
+ <div class="chat" style="word-break:keep-all"><div class="who">대표님</div><div class="q">세 곳 포트폴리오 다 좋아 보이는데, 뭘로 골라요?</div><div class="who r">담당자</div><div class="a">화면은 다 예뻐서… 같은 업종 사례 있는 곳으로 할까요?</div><div class="who">대표님</div><div class="q">근데 그 사례, 지금도 실제로 쓰고 있는 건가요? 🤔</div></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 7</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">QUIZ 1</div>
+ <h2>포트폴리오 화면,<br><span class="b">무엇부터</span> 확인할까요?</h2>
+ <div class="quiz" style="word-break:keep-all"><div><span>A</span>디자인이 가장 세련된 곳</div><div><span>B</span>사례 개수가 가장 많은 곳</div><div><span>C</span>지금 실제로 운영 중인지</div><div><span>D</span>소개서 분량</div></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 7</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">정답 1</div>
+ <h2>시안인지, <span class="b">운영 중</span>인지<br>먼저 물어보세요</h2>
+ <div class="quiz" style="word-break:keep-all"><div class="ok"><span>C</span>지금 실제로 운영 중인지</div></div>
+ <div class="list"><div class="item"><i>1</i>시연 계정·화면 공유로 볼 수 있나요?</div><div class="item"><i>2</i>이 프로젝트에서 직접 맡은 범위는?</div><div class="item"><i>3</i>관리자 화면·취소 처리도 보여 줄 수 있나요?</div></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 7</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">QUIZ 2</div>
+ <h2>같은 업종 사례가 없다면<br><span class="b">바로 제외?</span></h2>
+ <div class="quiz" style="word-break:keep-all"><div><span>A</span>네, 무조건 제외</div><div><span>B</span>업무 구조가 닮았는지 본다</div><div><span>C</span>가장 싼 곳을 고른다</div></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 7</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">정답 2</div>
+ <h2>업종보다<br><span class="b">업무 구조</span>가 닮았는지</h2>
+ <div class="quiz" style="word-break:keep-all"><div class="ok"><span>B</span>접수 → 배정 → 처리 → 정산</div></div>
+ <div class="list"><div class="item"><i>+</i>그 사례 담당자가 이번에도 참여하나요?</div><div class="item"><i>+</i>오픈 후 지금도 운영·유지보수 중인가요?</div></div>
+ <p class="save">👉 저장해 두고 업체 미팅 때 꺼내 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 7</span></div></section>
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">비슷한 <span class="hl">구축 사례</span>부터<br>함께 확인해 보세요</h2>
+ <p class="lead">솔컴바인 · 공동대표가 직접 상담하고<br>개발부터 운영까지 책임집니다.</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <p class="note">동료에게 보내 주세요 — 업체 고르기 전에 도움이 됩니다.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 7</span></div></section>
+</body></html>
