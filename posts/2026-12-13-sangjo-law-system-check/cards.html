@@ -1,0 +1,92 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/paper.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body>
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">상조 ERP</div>
+ <h1>할부거래법 개정,<br><span class="b">상조 전산</span><br>점검할 곳 4</h1>
+ <p class="lead">2026년 9월 공포, 1년 뒤 시행.<br>해약·환급·회원 정보부터 보세요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 7 →</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">어느 상조회사 사무실</div>
+ <div class="chat">
+  <div class="who">대표</div><div class="q">법 바뀐다는데<br>우리 프로그램은 괜찮아?</div>
+  <div class="who r">전산 담당</div><div class="a">해약 처리는 되는데…<br>기록이 몇 년치 남는지는 몰라요</div>
+  <div class="who">대표</div><div class="q">회원이 해약 서류<br>보여 달라고 하면?</div>
+  <div class="who r">전산 담당</div><div class="a">엑셀이랑 종이철을<br>다 뒤져야 해요 😥</div>
+ </div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">01 계약 해제 기록</div>
+ <h2>해제 후 <span class="b">5년</span>,<br>꺼내 볼 수 있나요?</h2>
+ <div class="ba">
+  <div class="before" style="font-size:37px;line-height:1.7;padding:44px 34px"><h4>✕ 지금</h4>해제는 상태값만<br>환급 계산은 엑셀<br>서류는 종이철</div>
+  <div class="after" style="font-size:37px;line-height:1.7;padding:44px 34px"><h4>✓ 개정법 대비</h4>요청일·산정 근거<br>지급일까지 기록<br>서류 파일 첨부</div>
+ </div>
+ <p class="lead" style="font-size:34px;margin-top:48px">소비자는 해제 때부터 최대 5년<br>관련 서류를 열람할 수 있게 됩니다.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">02 해약환급금 지급</div>
+ <h2>지급이 늦어지면<br><span class="b">누가 먼저 알까요?</span></h2>
+ <div class="ba">
+  <div class="before" style="font-size:37px;line-height:1.7;padding:44px 34px"><h4>✕ 지금</h4>전화·메모로 접수<br>지연돼도 모름<br>담당자만 앎</div>
+  <div class="after" style="font-size:37px;line-height:1.7;padding:44px 34px"><h4>✓ 개정법 대비</h4>접수→산정→<br>승인→지급 상태<br>지연 건 맨 위로</div>
+ </div>
+ <p class="lead" style="font-size:34px;margin-top:48px">해약환급금 미지급이<br>영업정지 사유에 새로 들어갔습니다.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">03 회원 정보</div>
+ <h2>누가 보고<br><span class="b">내려받았는지</span> 남나요?</h2>
+ <div class="ba">
+  <div class="before" style="font-size:37px;line-height:1.7;padding:44px 34px"><h4>✕ 지금</h4>누구나 전체 조회<br>엑셀 다운로드<br>기록 없음</div>
+  <div class="after" style="font-size:37px;line-height:1.7;padding:44px 34px"><h4>✓ 개정법 대비</h4>직무별 권한<br>조회·다운로드<br>이력 저장</div>
+ </div>
+ <p class="lead" style="font-size:34px;margin-top:48px">소비자 정보 무단이용도<br>영업정지 사유로 추가됐습니다.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">04 선수금 자료</div>
+ <h2>원장과 제출 자료,<br><span class="b">분기마다 맞추기</span></h2>
+ <div class="steps">
+  <div>회원 원장 (계약체결일)</div><i>↓</i>
+  <div>납입한 선수금 내역</div><i>↓</i>
+  <div>예치기관 제출 자료</div><i>↓</i>
+  <div>건수·금액 대조 보고서</div>
+ </div>
+ <p class="save">👉 저장해 두고 전산 점검 회의 때 꺼내 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 7</span></div></section>
+
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">상조 업무를 아는<br><span class="hl">ERP 개발사</span>와<br>시행 전에 점검하세요</h2>
+ <p class="lead">솔컴바인 · 공동대표가 직접 상담하고<br>개발부터 운영까지 책임집니다.</p>
+ <div class="btn">내년 사업계획 중이라면 지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <p class="note">2026년 12월 공정위 발표 기준. 시행일·세부 기준은 법령·시행령을 확인하세요. 동료에게도 공유해 주세요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 7</span></div></section>
+</body></html>
