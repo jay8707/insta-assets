@@ -1,0 +1,86 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/pop.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body>
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">AI 업무 활용법</div>
+ <h1>문의 메일<br><span class="b">자동 정리</span><br>6단계</h1>
+ <p class="lead">구글 워크스페이스 스튜디오로<br>메일 → 시트 → 답장 초안까지.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 8 →</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">오늘도 문의 메일 정리하기 전</div>
+ <div class="memo" style="font-size:40px;line-height:1.9;margin-top:70px">☐ 견적 문의 메일 열기<br>☐ 엑셀에 회사명·요청 옮기기<br>☐ 담당자에게 따로 연락<br>☐ <s>답장은 내일 쓰자…</s><br><u>→ 반복이면 플로우로!</u></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">업무 흐름</div>
+ <h2>메일 한 통이<br><span class="b">이렇게</span> 흘러갑니다</h2>
+ <div class="steps">
+  <div>When I get an email — 메일 도착</div><i>↓</i>
+  <div>Decide — 진짜 문의인지 판단</div><i>↓</i>
+  <div>Extract — 회사·요청·일정 뽑기</div><i>↓</i>
+  <div>Add a row — 시트에 한 줄</div><i>↓</i>
+  <div>답장 초안 + Chat 알림</div>
+ </div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">01 · 02 준비물과 시작 조건</div>
+ <h2>만들기 전<br><span class="b">이것부터</span> 확인</h2>
+ <div class="memo" style="font-size:36px;line-height:1.8">☐ 지원 버전 + 관리자가 제미나이 허용<br>☐ 컴퓨터 브라우저에서 만들기<br>☐ 기록용 시트 열 이름 먼저<br>☐ 시작 조건은 <u>좁게</u><br>　(Gmail 기본 라벨만 선택 가능)</div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">03 Decide 조건 예시</div>
+ <h2>진짜 문의만<br><span class="b">걸러 내는 문장</span></h2>
+ <div class="memo" style="font-size:34px;line-height:1.75">"견적 요청·주문·AS 요청이면 <u>참</u>.<br>광고·뉴스레터·자동 알림·영수증이면<br>거짓. 애매하면 참으로 답한다."</div>
+ <p class="lead" style="font-size:32px;margin-top:44px">놓치는 문의보다 한 번 더 보는 편이<br>낫기 때문에 '애매하면 참'.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">05 답장 초안 지침</div>
+ <h2>가격·납기는<br><span class="b">약속하지 않게</span></h2>
+ <div class="memo" style="font-size:33px;line-height:1.75">너는 [회사명] 영업지원 담당이다.<br>1) 감사 인사로 시작<br>2) 요청 내용을 한 문장으로 정리<br>3) 가격·납기는 <u>'담당자 확인 후 연락'</u><br>4) 빠진 정보는 질문 2개 이내</div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">06 · 주의할 점</div>
+ <h2>보내는 건<br><span class="b">사람이</span> 합니다</h2>
+ <div class="ba">
+  <div class="before" style="font-size:34px;line-height:1.7"><h4>✕ 피할 것</h4>답장 자동 발송<br>없는 정보 추측<br>시험 없이 켜기</div>
+  <div class="after" style="font-size:34px;line-height:1.7"><h4>✓ 이렇게</h4>임시보관 초안<br>'확인 필요' 표시<br>내 메일로 Test run</div>
+ </div>
+ <p class="save" style="margin-bottom:150px">👉 저장해 두고 플로우 만들 때 꺼내 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 8</span></div></section>
+
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">반복 업무,<br><span class="hl">시스템으로 바꿀 때</span>가<br>됐다면 상담하세요</h2>
+ <p class="lead">솔컴바인 · 업무 시스템 개발 · 공동대표가 직접 상담<br>내년 사업계획·지원사업 준비 중이라면</p>
+ <div class="btn">지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <p class="note">2026년 12월 Google 공식 도움말 기준이며<br>버전·관리자 설정에 따라 다를 수 있어요. 동료에게도 공유해 주세요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">8 / 8</span></div></section>
+</body></html>
