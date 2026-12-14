@@ -1,0 +1,83 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/pop.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body>
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">외주 개발</div>
+ <h1>납품 메일 오기 전<br>정할 <span class="b">검수 6가지</span></h1>
+ <p class="lead">"개발 완료했습니다, 검수 부탁드려요."<br>무엇을 보고 합격이라 답하시겠어요?</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 8 →</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">이런 적 있나요</div>
+ <h2>개발사는 완료,<br><span class="b">직원은 아직</span></h2>
+ <div class="chat">
+  <div class="who">개발사</div><div class="q">요청하신 기능 전부 넣었습니다. 검수 부탁드려요!</div>
+  <div class="who r">영업팀</div><div class="a">주문은 되는데 출고 쪽에 안 떠요…</div>
+  <div class="who">대표</div><div class="q">뭘 기준으로 합격이라고 해야 하지?</div>
+ </div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">01 검수 기준</div>
+ <h2>기능 이름 말고<br><span class="b">확인할 문장</span>으로</h2>
+ <div class="memo">☐ <s>주문 관리 기능</s><br>☐ <u>영업이 주문 등록 → 출고 목록에 바로 보임</u><br>☐ <s>권한 관리</s><br>☐ <u>현장 계정엔 단가 화면이 안 보임</u></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">02 일정 · 03 역할</div>
+ <h2>납품일 하루에<br><span class="b">몰지 마세요</span></h2>
+ <div class="memo">☐ 중간 확인 2~3번 날짜 잡기<br>☐ 화면 설계 → 핵심 업무 한 바퀴<br>☐ 사용자는 업무, 전산은 기술 확인<br>☐ <u>의견은 한 사람이 모아서 전달</u></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">04 기록</div>
+ <h2>"이상해요" 대신<br><span class="b">이 5줄</span>로 요청</h2>
+ <div class="memo">① 검수 항목 번호<br>② 테스트한 버전<br>③ 넣은 자료<br>④ 기대한 결과 vs <u>실제 결과</u><br>⑤ 수정 후 같은 조건으로 재확인</div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">05 구분</div>
+ <h2>보완 요청과<br><span class="b">추가 요청</span>은 따로</h2>
+ <div class="ba">
+  <div class="before"><h4>보완</h4>처음 합의한 기준을<br>못 채운 것<br><br>→ 검수 안에서<br>수정·재검수</div>
+  <div class="after"><h4>추가</h4>검수 중<br>새로 생긴 요구<br><br>→ 일정·비용 확인 후<br>기준도 새로 적기</div>
+ </div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 8</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">06 인수</div>
+ <h2>기능 말고도<br><span class="b">받아야 할 것</span></h2>
+ <div class="memo">☐ 회사 관리 계정으로 관리자 권한<br>☐ 서버·도메인 명의, 소스코드 전달<br>☐ 사용 안내서·미해결 목록<br>☐ 오픈 후 문의·장애 연락처</div>
+ <p class="save">👉 저장해 두고 납품 메일 오면 꺼내 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 8</span></div></section>
+
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">검수 기준부터<br><span class="hl">운영 인계</span>까지,<br>만든 사람이 책임지는</h2>
+ <p class="lead">솔컴바인 · 공동대표가 직접 상담하고<br>개발부터 운영까지 맡습니다.</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">8 / 8</span></div></section>
+</body></html>
