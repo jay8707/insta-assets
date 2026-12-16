@@ -1,0 +1,76 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/night.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body>
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">유지보수·운영</div>
+ <h1>SSL 인증서 <span class="b">100일</span>,<br>3월 전 할 6가지</h1>
+ <p class="lead">2027년 3월 15일부터 새 인증서는<br>최대 100일. 갱신이 1년에 서너 번이 됩니다.</p>
+<div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 8 →</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">어느 월요일 아침</div>
+ <h2>"홈페이지에<br><span class="b">보안 경고</span>가 떠요"</h2>
+ <div class="chat">
+  <div class="who">고객</div><div class="q">사이트 접속하면 경고가 떠요. 해킹인가요?</div>
+  <div class="who r">우리 담당자</div><div class="a">확인해 보니 인증서가 만료됐어요… 관리자 페이지도요.</div>
+  <div class="who">대표</div><div class="q">갱신은 누가 하기로 했었죠?</div>
+ </div>
+<div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 8</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">QUIZ 1</div>
+ <h2>2027년 3월 15일부터<br>새 인증서 <span class="b">최대 유효기간</span>은?</h2>
+ <div class="quiz"><div><span>A</span>398일</div><div><span>B</span>200일</div><div><span>C</span>100일</div><div><span>D</span>47일</div></div>
+<div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 8</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">정답 1</div>
+ <h2>정답은 <span class="b">C. 100일</span></h2>
+ <div class="quiz"><div class="ok"><span>C</span>100일 (2027.3.15부터)</div></div>
+ <p class="lead" style="margin-top:40px">2026년 3월부터 이미 200일로 줄었고,<br>2029년 3월부터는 47일이 됩니다.<br>이미 받은 인증서는 원래 만료일까지 써요.</p>
+<div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 8</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">QUIZ 2</div>
+ <h2>만료 알림 메일,<br><span class="b">어디로</span> 받아야 할까?</h2>
+ <div class="quiz"><div><span>A</span>처음 설치한 담당자 개인 메일</div><div><span>B</span>개발사 영업 담당 메일</div><div><span>C</span>회사 공용 메일 + 운영사</div><div><span>D</span>안 받아도 자동이니 괜찮다</div></div>
+<div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 8</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">정답 2</div>
+ <h2>정답은 <span class="b">C. 공용 메일</span></h2>
+ <div class="quiz"><div class="ok"><span>C</span>회사 공용 메일 + 운영사</div></div>
+ <p class="lead" style="margin-top:40px">알림이 퇴사자 메일로 가서 아무도 몰랐던<br>경우가 흔해요. 자동 갱신도 서버 이전 뒤<br>멈출 수 있으니 실패 알림은 꼭 받으세요.</p>
+<div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 8</span></div></section>
+<section class="s"><div class="grid"></div>
+ <div class="no">연말 점검 메모</div>
+ <h2>3월 전에 끝낼 <span class="b">6가지</span></h2>
+ <div class="memo">☐ <u>주소 목록</u>과 만료일 표 만들기<br>☐ 주소별 자동·수동 구분<br>☐ 수동인 곳 자동화 일정 잡기<br>☐ 알림 메일 → 회사 공용 주소<br>☐ 앱이 붙는 서버도 확인<br>☐ 유지보수 계약에 <u>갱신 담당</u> 적기</div>
+ <p class="save">👉 저장해 두고 연말 점검 때 꺼내 보세요</p>
+<div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 8</span></div></section>
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">인증서·서버 점검까지<br><span class="hl">운영을 맡길 곳</span>이<br>필요하다면</h2>
+ <p class="lead">솔컴바인 · 공동대표가 직접 상담하고,<br>개발부터 운영까지 책임집니다.</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <p class="note">동료에게 보내 주세요 · 일정은 CA/Browser Forum 기준</p>
+<div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">8 / 8</span></div></section>
+</body></html>
