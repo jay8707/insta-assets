@@ -1,0 +1,90 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/mint.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body>
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">맞춤 개발</div>
+ <h1>견적 3곳이<br>다 다른 이유,<br><span class="b">정의서 6단계</span></h1>
+ <p class="lead">2027년 시스템 개발,<br>견적 받기 전에 이것부터.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 7 →</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">이런 적 있으시죠</div>
+ <h2>같은 설명을 했는데<br><span class="b">견적이 제각각</span></h2>
+ <div class="chat">
+  <div class="who">대표</div><div class="q">개발사 세 곳 견적이 왜 이렇게 달라요?</div>
+  <div class="who r">담당자</div><div class="a">관리자 화면을 넣은 곳,<br>뺀 곳이 있대요…</div>
+  <div class="who">대표</div><div class="q">우리가 뭘 원하는지 적어 준 게 없었네요.</div>
+ </div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">1단계 · 목적과 범위</div>
+ <h2>한 장에 <span class="b">누가·어디서</span><br>+ 안 하는 것</h2>
+ <div class="ba">
+  <div class="before" style="border-radius:36px"><h4>말로만</h4>"관리 프로그램<br>하나 만들어<br>주세요"</div>
+  <div class="after" style="border-radius:36px"><h4>정의서</h4>현장 직원은 휴대폰,<br>사무실은 PC.<br>쇼핑몰 연동은 다음에.</div>
+ </div>
+ <p class="lead">"이번에 하지 않는 것"을 적어 두면<br>범위를 두고 생기는 오해가 줄어요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">2·3단계 · 서식과 흐름</div>
+ <h2>지금 쓰는 <span class="b">엑셀·종이</span>가<br>곧 요구사항</h2>
+ <div class="ba">
+  <div class="before" style="border-radius:36px"><h4>말로만</h4>"엑셀처럼<br>쓰면 돼요"<br>정상 흐름만 설명</div>
+  <div class="after" style="border-radius:36px"><h4>정의서</h4>쓰는 양식 첨부<br>+ 취소·수정·반품<br>예외까지 적기</div>
+ </div>
+ <p class="lead">개발 기간을 늘리는 건 대부분<br>취소·수정 같은 예외 처리예요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">4단계 · 기능 목록</div>
+ <h2>기능마다 <span class="b">번호</span>와<br>우선순위</h2>
+ <div class="ba">
+  <div class="before" style="border-radius:36px"><h4>말로만</h4>"빠르고<br>편하게요"</div>
+  <div class="after" style="border-radius:36px"><h4>정의서</h4>F-01 거래처 검색<br>F-02 엑셀 내려받기<br>F-03 알림톡 (나중에)</div>
+ </div>
+ <p class="lead">번호가 있으면 견적서·회의록에서<br>같은 기능을 같은 이름으로 불러요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">5·6단계 · 연동·이관·버전</div>
+ <h2>옮길 데이터 정하고<br><span class="b">v1.0</span>으로 견적</h2>
+ <div class="ba">
+  <div class="before" style="border-radius:36px"><h4>말로만</h4>오픈 직전에<br>"예전 자료도<br>옮겨 주세요"</div>
+  <div class="after" style="border-radius:36px"><h4>정의서</h4>이관 범위 명시<br>같은 버전 2~3곳<br>계약서에 첨부</div>
+ </div>
+ <p class="save">👉 저장해 두고 견적 요청 전에 꺼내 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 7</span></div></section>
+
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">정의서가 비어 있어도<br><span class="hl">서식만 들고</span><br>오시면 됩니다</h2>
+ <p class="lead">솔컴바인 · 공동대표가 직접 상담·기획하고,<br>개발부터 운영까지 책임집니다.</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 7</span></div></section>
+
+</body></html>
