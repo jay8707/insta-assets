@@ -1,0 +1,71 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/blue.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body>
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">AI 업무 활용법</div>
+ <h1 style="font-size:84px">NEW<br>말하면 메일이<br>써지는 <span class="b">클로드<br>빠른 쓰기</span></h1>
+ <p class="lead">12월 17일 나온 새 기능,<br>외근 뒤 답장에 쓰는 법</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 7 →</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">외근 다녀온 날 메모</div>
+ <h2>답장은 밀렸는데<br><span class="b">손이 안 따라가요</span></h2>
+ <div class="memo">☐ 거래처 회신 메일 8통<br>☐ 팀 메신저 답장 12개<br>☐ <s>밤에 몰아서 타이핑</s><br>☑ <u>말로 시키고 확인만 하기</u></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">STEP 1 · 켜기</div>
+ <h2>설정에서<br><span class="b">한 번만</span> 켜 두세요</h2>
+ <div class="memo" style="font-size:33px">☐ Claude Desktop 최신 버전<br>☐ Settings › Desktop app<br>☐ Quick write › <u>Dictate anywhere</u> 켜기<br>☐ Mac: 손쉬운 사용·마이크 허용<br>☐ Words to recognize에 회사·제품명</div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">STEP 2 · 키 3개</div>
+ <h2>누르는 동안만<br><span class="b">듣고 씁니다</span></h2>
+ <div class="memo" style="font-size:33px">🎙️ 받아쓰기 <u>오른쪽 Command</u><br>　(Win 오른쪽 Ctrl)<br>🗣️ 말로 요청 <u>오른쪽 Command+Option</u><br>　(Win 오른쪽 Ctrl+Shift)<br>⌨️ 글로 요청 <u>오른쪽 Option</u><br>　(Win 오른쪽 Alt)</div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">STEP 3 · 업무 흐름</div>
+ <h2>메일 답장,<br><span class="b">이 순서</span>로</h2>
+ <div class="steps"><div>답장 칸에 커서 두기</div><i>↓</i><div>요청 키 + "목요일 가능, 정중하게"</div><i>↓</i><div>초안에서 날짜·이름 확인</div><i>↓</i><div>보내기는 직접 누르기</div></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">그대로 말해 보세요</div>
+ <h2 style="font-size:56px">"선택한 문단을 세 문장으로<br>줄이고 <span class="b">거래처 말투</span>로"</h2>
+ <div class="memo" style="font-size:32px">⚠ Team·Enterprise 플랜은 아직 X<br>⚠ 한국어 등 영어 외 언어는 베타<br>⚠ 터미널·비밀번호 칸은 입력 안 됨<br>⚠ 날짜·금액은 <u>사람이 확인</u></div>
+ <p class="save">👉 저장해 두고 내일 아침 메일에 써 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 7</span></div></section>
+
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">반복 업무,<br><span class="hl">시스템으로 바꿀 때</span>가<br>됐다면 상담하세요</h2>
+ <p class="lead">솔컴바인 · 업무 시스템 개발 · 공동대표가 직접 상담</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <p class="note">2026년 12월 17일 Anthropic 공식 발표·도움말 기준(베타 기능)</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 7</span></div></section>
+</body></html>
