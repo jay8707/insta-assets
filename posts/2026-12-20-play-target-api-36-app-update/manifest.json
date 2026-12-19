@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-20-play-target-api-36-app-update",
+ "caption": "구글 플레이 타깃 API 36, 회사 앱 업데이트가 막히기 전에 확인하세요.\n✔ 2026년 8월 31일부터 업데이트는 API 36 이상\n✔ 35 미만 앱은 새 기기 신규 사용자에게 안 보여요\n✔ 2027년 2월 1일부터 16KB 미지원 업데이트는 출시 불가\n✔ iOS는 Xcode 26·iOS 26 SDK 빌드 기준\n✔ 개발자 계정·소스는 회사 명의로\n✔ 유지보수 계약에 \"OS·스토어 기준 대응\" 넣기\n👉 저장해 두고 유지보수 계약 때 꺼내 보세요. 앱 담당 동료에게 보내 주셔도 좋아요.\n자세한 내용은 블로그에 정리해 두었어요. 프로필 링크에서 확인하실 수 있습니다.\n솔컴바인 — 공동대표가 직접 상담·기획하고 개발부터 운영까지 책임지는 업무 시스템 개발 회사\n📞 1800-8477 · solcombine.com\n#솔컴바인 #타깃API #앱유지보수 #구글플레이 #앱업데이트",
+ "fb_caption": "구글 플레이 타깃 API 36, 회사 앱 업데이트가 막히기 전에 확인하세요.\n✔ 2026년 8월 31일부터 업데이트는 API 36 이상\n✔ 35 미만 앱은 새 기기 신규 사용자에게 안 보여요\n✔ 2027년 2월 1일부터 16KB 미지원 업데이트는 출시 불가\n✔ iOS는 Xcode 26·iOS 26 SDK 빌드 기준\n✔ 개발자 계정·소스는 회사 명의로\n✔ 유지보수 계약에 \"OS·스토어 기준 대응\" 넣기\n👉 저장해 두고 유지보수 계약 때 꺼내 보세요. 앱 담당 동료에게 보내 주셔도 좋아요.\n자세한 내용은 블로그에 정리해 두었어요 👉 https://blog.naver.com/solcombine\n솔컴바인 — 공동대표가 직접 상담·기획하고 개발부터 운영까지 책임지는 업무 시스템 개발 회사\n📞 1800-8477 · solcombine.com\n#솔컴바인 #타깃API #앱유지보수 #구글플레이 #앱업데이트",
+ "link": "https://solcombine.com/operation/cases",
+ "theme": "pop",
+ "format": "F4",
+ "files": [
+  {
+   "media_type": "IMAGE",
+   "image_url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-20-play-target-api-36-app-update/01.jpg"
+  },
+  {
+   "media_type": "IMAGE",
+   "image_url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-20-play-target-api-36-app-update/02.jpg"
+  },
+  {
+   "media_type": "IMAGE",
+   "image_url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-20-play-target-api-36-app-update/03.jpg"
+  },
+  {
+   "media_type": "IMAGE",
+   "image_url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-20-play-target-api-36-app-update/04.jpg"
+  },
+  {
+   "media_type": "IMAGE",
+   "image_url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-20-play-target-api-36-app-update/05.jpg"
+  },
+  {
+   "media_type": "IMAGE",
+   "image_url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-20-play-target-api-36-app-update/06.jpg"
+  },
+  {
+   "media_type": "IMAGE",
+   "image_url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-20-play-target-api-36-app-update/07.jpg"
+  }
+ ],
+ "fb_photos": [
+  {
+   "type": "url",
+   "url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-20-play-target-api-36-app-update/01.jpg"
+  },
+  {
+   "type": "url",
+   "url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-20-play-target-api-36-app-update/02.jpg"
+  },
+  {
+   "type": "url",
+   "url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-20-play-target-api-36-app-update/03.jpg"
+  },
+  {
+   "type": "url",
+   "url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-20-play-target-api-36-app-update/04.jpg"
+  },
+  {
+   "type": "url",
+   "url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-20-play-target-api-36-app-update/05.jpg"
+  },
+  {
+   "type": "url",
+   "url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-20-play-target-api-36-app-update/06.jpg"
+  },
+  {
+   "type": "url",
+   "url": "https://raw.githubusercontent.com/jay8707/insta-assets/main/posts/2026-12-20-play-target-api-36-app-update/07.jpg"
+  }
+ ]
+}
