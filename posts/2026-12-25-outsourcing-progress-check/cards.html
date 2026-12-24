@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/pop.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body>
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">외주 개발</div>
+ <h1>진행률 80%라던<br>외주 개발,<br><span class="b">3가지로 확인</span></h1>
+ <p class="lead">2027년 오픈이 잡혀 있다면<br>중간 점검은 지금부터예요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 7 →</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">이런 적 있으신가요?</div>
+ <h2>보고서는<br><span class="b">거의 다 됐다</span>는데…</h2>
+ <div class="memo">☐ 주간 보고: "진행률 80%"<br>☐ 테스트 화면: <s>주문 관리</s> 로그인만<br>☐ "이것도 넣어 주세요" 말로만 5건<br>☐ 서버 계정은 <u>업체 담당자 이름</u></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">QUIZ 1</div>
+ <h2>"진행률 80%" 보고,<br><span class="b">먼저 볼 것</span>은?</h2>
+ <div class="quiz"><div><span>A</span>보고서의 진행률 그래프</div><div><span>B</span>테스트 서버의 새 화면</div><div><span>C</span>투입된 개발자 수</div><div><span>D</span>작성한 문서 분량</div></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">정답</div>
+ <h2>숫자 말고<br><span class="b">눌러지는 화면</span></h2>
+ <div class="quiz"><div class="ok"><span>B</span>테스트 서버의 새 화면</div></div>
+ <div class="list"><div class="item"><i>1</i>진행률 계산 기준은 업체마다 달라요</div><div class="item"><i>2</i>"새로 눌러 볼 화면은?" 물어보기</div><div class="item"><i>3</i>테스트 계정을 받아 직원이 직접 확인</div></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">QUIZ 2</div>
+ <h2>"이 기능도 추가해 주세요"<br><span class="b">언제 기록</span>할까요?</h2>
+ <div class="quiz"><div><span>A</span>검수 때 한꺼번에</div><div><span>B</span>개발이 끝난 뒤</div><div><span>C</span>요청한 그날 바로</div><div><span>D</span>문제가 생기면</div></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">정답</div>
+ <h2>요청한 그날,<br><span class="b">한 줄로</span></h2>
+ <div class="quiz"><div class="ok"><span>C</span>요청한 그날 바로</div></div>
+ <div class="list"><div class="item"><i>✓</i>요청일·내용·일정 영향·승인 여부</div><div class="item"><i>✓</i>절반 지점엔 저장소·서버 회사 계정 권한 확인</div></div>
+ <p class="save">👉 저장해 두고 다음 주간 보고 때 꺼내 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 7</span></div></section>
+
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">진행 상황을<br><span class="hl">화면으로 함께</span><br>확인하며 개발합니다</h2>
+ <p class="lead">솔컴바인 · 공동대표가 직접 상담<br>개발부터 운영까지 책임집니다.</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 7</span></div></section>
+
+</body></html>
