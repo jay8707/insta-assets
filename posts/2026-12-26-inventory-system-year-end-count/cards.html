@@ -1,0 +1,93 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/blue.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body>
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">업종별 업무 시스템</div>
+ <h1>연말 재고실사,<br><span class="b">시스템 전</span><br>정할 6가지</h1>
+ <p class="lead">엑셀 숫자와 창고 숫자가 다르다면,<br>2027년 재고관리 시스템을 준비할 때예요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 7 →</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">연말 창고 앞에서</div>
+ <h2>"엑셀엔 120개,<br>선반엔 <span class="b">97개</span>?"</h2>
+ <div class="chat">
+  <div class="who">창고 담당</div><div class="q">실사해 보니 또 안 맞아요. 누가 언제 뺐는지 기록이 없어요.</div>
+  <div class="who r">대표</div><div class="a">내년엔 재고 프로그램 들이자.<br>근데 뭐부터 정해야 하지?</div>
+ </div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">QUIZ 1</div>
+ <h2>새 시스템 첫날,<br><span class="b">꼭 필요한 숫자</span>는?</h2>
+ <div class="quiz">
+  <div><span>A</span>올해 매출 합계</div>
+  <div><span>B</span>연말 실사 수량(기준 시점 포함)</div>
+  <div><span>C</span>거래처 수</div>
+  <div><span>D</span>직원 수</div>
+ </div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">정답</div>
+ <h2>연말 실사 수량이<br><span class="b">기초재고</span>가 됩니다</h2>
+ <div class="quiz"><div class="ok"><span>B</span>연말 실사 수량(기준 시점 포함)</div></div>
+ <div class="list">
+  <div class="item"><i>1</i>품목·위치·단위·수량을 칸으로 나눠 엑셀로</div>
+  <div class="item"><i>2</i>"12월 31일 마감 기준"처럼 기준 시점 적기</div>
+  <div class="item"><i>3</i>같은 물건 다른 이름은 코드 하나로 정리</div>
+ </div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">QUIZ 2</div>
+ <h2>실사 차이가 나면<br>시스템에서는?</h2>
+ <div class="quiz">
+  <div><span>A</span>재고 숫자를 바로 덮어쓴다</div>
+  <div class="ok"><span>B</span>사유 고르고 승인 후 조정</div>
+  <div><span>C</span>다음 실사까지 그냥 둔다</div>
+ </div>
+ <p class="lead" style="font-size:34px">사유가 쌓이면 차이가 잦은 품목과 원인이 보여요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">나머지 정할 것</div>
+ <h2>개발사 연락 전<br><span class="b">이것까지</span> 적어 두세요</h2>
+ <div class="list">
+  <div class="item v"><i>✓</i>재고가 바뀌는 순간 전부(반품·불량·이동)</div>
+  <div class="item v"><i>✓</i>누가, 언제, 어디서 입력할지</div>
+  <div class="item v"><i>✓</i>1차는 입출고·조정·현황만</div>
+ </div>
+ <p class="save">👉 저장해 두고 연말 실사 때 꺼내 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 7</span></div></section>
+
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">우리 창고에 맞는<br><span class="hl">재고관리 시스템</span>,<br>함께 설계해요</h2>
+ <p class="lead">솔컴바인 · 공동대표가 직접 상담하고,<br>개발부터 운영까지 책임집니다.</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <p class="note">동료에게 보내 주세요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 7</span></div></section>
+</body></html>
