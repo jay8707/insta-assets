@@ -1,0 +1,90 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/paper.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body>
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">AI 업무 활용법</div>
+ <h1><span class="b">NEW</span> 클로드<br>프로젝트끼리<br>메시지 주고받기</h1>
+ <p class="lead">12월 22일 베타로 나온 새 기능,<br>사업계획 자료 모으는 데 써 보세요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 7 →</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">연말, 이런 상황</div>
+ <h2>자료는 프로젝트마다<br><span class="b">흩어져</span> 있고…</h2>
+ <div class="chat">
+  <div class="who">팀장</div><div class="q">내년 사업계획에<br>올해 문의 업종 정리 넣어 줘요</div>
+  <div class="who r">나</div><div class="a">영업 프로젝트에 있는데…<br>또 복사해서 붙여야겠네요 😢</div>
+  <div class="who">팀장</div><div class="q">견적 기준도 바뀐 거 반영하고요</div>
+ </div>
+ <p class="lead" style="margin-top:50px">프로젝트를 나눠 쓸수록<br><span class="b">복사·붙여넣기</span>가 늘어납니다.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">이제는 이렇게</div>
+ <h2>사업계획 프로젝트가<br><span class="b">직접 물어봅니다</span></h2>
+ <div class="chat">
+  <div class="who">나 → 사업계획 프로젝트</div><div class="q">"영업 정리" 프로젝트에<br>올해 문의 많은 업종 3곳 물어봐 줘</div>
+  <div class="who r">클로드</div><div class="a">처음 보내는 곳이라<br>메시지를 먼저 보여 드릴게요.<br>보낼까요?</div>
+  <div class="who">나</div><div class="q">Allow once ✅</div>
+ </div>
+ <p class="lead" style="margin-top:50px">답은 <span class="b">보낸 대화로</span> 돌아옵니다.<br>한 곳에서 자료를 모아 초안을 이어 쓰세요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">업무 흐름</div>
+ <h2>묻고 받아 <span class="b">초안까지</span></h2>
+ <div class="steps">
+  <div>① 역할별 프로젝트 나누기</div><i>↓</i>
+  <div>② 보낼 내용 + 받을 프로젝트 이름 말하기</div><i>↓</i>
+  <div>③ 처음엔 Allow once로 내용 확인</div><i>↓</i>
+  <div>④ 답은 보낸 대화로 돌아옴 → 초안 반영</div><i>↓</i>
+  <div>⑤ 숫자는 원본과 사람이 확인</div>
+ </div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">받는 쪽 프로젝트 지침 예시</div>
+ <h2>답하는 규칙을<br><span class="b">지침</span>으로 적어 두기</h2>
+ <div class="chat">
+  <div class="who">Project instructions</div>
+  <div class="q">다른 프로젝트에서 질문이 오면<br>① 이 프로젝트 자료로 확인된 것만<br>② 없으면 "자료 없음"<br>③ 거래처 실명·금액은 [거래처A]로<br>답은 표 1개 + 요약 3줄</div>
+ </div>
+ <p class="lead" style="margin-top:40px">답 형식이 매번 같아져<br>사업계획서에 붙이기 쉬워집니다.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">주의할 점</div>
+ <h2>권한은 <span class="b">좁게</span>,<br>확인은 사람이</h2>
+ <div class="memo">☐ <u>Always allow</u>는 꼭 필요한 사이만<br>☐ 끄는 곳: Project settings › General<br>☐ 숫자·계약 내용은 원본과 대조<br>☐ 개인정보·영업비밀은 보안 정책 먼저<br>☐ Pro·Max·Ultra <s>모든 플랜</s> 베타</div>
+ <p class="save">👉 저장해 두고 사업계획 쓸 때 따라 해 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 7</span></div></section>
+
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">반복 업무,<br><span class="hl">시스템으로 바꿀 때</span>가<br>됐다면 상담하세요</h2>
+ <p class="lead">솔컴바인 · 업무 시스템 개발<br>공동대표가 직접 상담합니다.</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 7</span></div></section>
+</body></html>
