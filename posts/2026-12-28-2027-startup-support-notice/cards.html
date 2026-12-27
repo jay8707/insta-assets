@@ -1,0 +1,72 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../template/base.css"><link rel="stylesheet" href="../../template/themes/paper.css"><style>
+.chat{margin-top:40px;display:flex;flex-direction:column;gap:22px;position:relative}
+.chat .q,.chat .a{max-width:82%;padding:24px 30px;border-radius:30px;font-size:36px;line-height:1.45}
+.chat .q{align-self:flex-start;background:var(--card);border:var(--card-border);border-top-left-radius:8px;box-shadow:var(--shadow)}
+.chat .a{align-self:flex-end;background:var(--accent);color:var(--accent-ink);border-top-right-radius:8px;font-weight:600}
+.chat .who{font-size:24px;color:var(--mute);margin-bottom:-14px}
+.chat .who.r{align-self:flex-end}
+.memo{margin-top:44px;background:#fffbe6;color:#3a3220;border-radius:18px;padding:44px 48px;font-size:36px;line-height:1.75;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;transform:rotate(-1deg)}
+.memo:before{content:'';position:absolute;top:-18px;left:50%;width:160px;height:36px;margin-left:-80px;background:rgba(255,214,102,.75);border-radius:4px}
+.memo s{color:#a0937a}
+.memo u{text-decoration:none;background:linear-gradient(transparent 60%,#ffe08a 60%)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px;position:relative}
+.ba>div{border-radius:var(--radius);padding:34px 30px;font-size:32px;line-height:1.55;background:var(--card);border:var(--card-border);box-shadow:var(--shadow)}
+.ba>div h4{font-size:34px;margin-bottom:16px}
+.ba .before h4{color:var(--x)}.ba .after h4{color:var(--v)}
+.ba .after{outline:4px solid var(--accent)}
+.quiz{margin-top:44px;display:grid;gap:20px;position:relative}
+.quiz div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:28px 34px;font-size:36px;font-weight:600;box-shadow:var(--shadow)}
+.quiz div.ok{background:var(--accent);color:var(--accent-ink)}
+.quiz div span{display:inline-block;width:56px;font-weight:800;color:var(--accent)}
+.quiz div.ok span{color:var(--accent-ink)}
+.steps{margin-top:50px;display:flex;flex-direction:column;align-items:stretch;position:relative}
+.steps div{background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:24px 32px;font-size:34px;font-weight:600;box-shadow:var(--shadow)}
+.steps i{font-style:normal;text-align:center;font-size:36px;color:var(--accent);line-height:1.3;padding:4px 0}
+.save{margin-top:auto;margin-bottom:160px;font-size:32px;font-weight:700;color:var(--accent);position:relative}
+</style></head><body>
+<section class="s cover"><div class="grid"></div>
+ <div class="tag">정부지원금 개발</div>
+ <h1>지원사업 <span class="b">521개</span>,<br>우리 회사는<br>어디부터 볼까</h1>
+ <p class="lead">12월 24일 나온 2027 창업지원 통합공고,<br>개발비 넣기 전 보는 순서</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">1 / 7 →</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">통합공고 처음 연 날</div>
+ <h2>표는 길고,<br><span class="b">뭘 봐야 할지</span> 모르겠다면</h2>
+ <div class="memo" style="font-size:44px;margin-top:80px">☐ 4조 6,943억… 다 지원금인가?<br>☐ 우리 회사는 몇 년 차 대상?<br>☐ <s>공고 뜨면 그때 준비하지 뭐</s><br>☐ <u>신청은 세부 공고에서 따로!</u></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">2 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">STEP 1~3 · 후보 줄이기</div>
+ <h2>통합공고는<br><span class="b">이 순서</span>로 보세요</h2>
+ <div class="steps" style="margin-top:80px"><div style="font-size:42px;padding:40px 44px">① 업력 계산 — 사업자등록일·설립일 기준</div><i style="font-size:48px">↓</i><div style="font-size:42px;padding:40px 44px">② 새 8대 분류에서 우리 단계 찾기</div><i style="font-size:48px">↓</i><div style="font-size:42px;padding:40px 44px">③ "신규 모집" 예산·지원 방식 확인</div></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">3 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">STEP 4~6 · 세부 공고</div>
+ <h2>신청은<br><span class="b">세부 공고</span>에서 받아요</h2>
+ <div class="steps" style="margin-top:80px"><div style="font-size:42px;padding:40px 44px">④ 부처·지자체 누리집 세부 공고 대기</div><i style="font-size:48px">↓</i><div style="font-size:42px;padding:40px 44px">⑤ "주관기관 모집"인지 먼저 구분</div><i style="font-size:48px">↓</i><div style="font-size:42px;padding:40px 44px">⑥ 사업비 기준에서 외주용역비 확인</div></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">4 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">1월 전 준비</div>
+ <h2>시스템 개발이 들어간다면<br><span class="b">연말에 3가지</span></h2>
+ <div class="steps" style="margin-top:80px"><div style="font-size:42px;padding:40px 44px">사용자별 화면 목록 한 장</div><i style="font-size:48px">↓</i><div style="font-size:42px;padding:40px 44px">그 목록으로 견적 2~3곳</div><i style="font-size:48px">↓</i><div style="font-size:42px;padding:40px 44px">협약기간에서 거꾸로 세운 일정</div></div>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">5 / 7</span></div></section>
+
+<section class="s"><div class="grid"></div>
+ <div class="no">헷갈리기 쉬운 곳</div>
+ <h2>이 세 가지는<br><span class="b">공고문으로</span> 확인</h2>
+ <div class="list" style="font-size:40px"><div class="item x"><i>✕</i>사업 전체 예산 = 우리 팀 지원액</div><div class="item v"><i>✓</i>팀별 한도·외주용역비 인정 범위는 세부 공고</div><div class="item v"><i>✓</i>협약 전 계약은 인정 어려울 수 있어요</div></div>
+ <p class="save">👉 저장해 두고 1월 공고 때 꺼내 보세요</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">6 / 7</span></div></section>
+
+<section class="s cta"><div class="grid"></div>
+ <h2 style="margin-top:40px">협약기간 안에 끝나는<br><span class="hl">시스템·앱 개발</span>,<br>미리 상의하세요</h2>
+ <p class="lead">솔컴바인 · 공동대표가 직접 상담하고<br>개발부터 운영까지 책임집니다.</p>
+ <div class="btn">내년 사업계획·지원사업 준비 중이라면<br>지금 일정·견적 상담</div>
+ <div class="contact"><b>☎ 1800-8477</b><br>solcombine.com</div>
+ <p class="note">중소벤처기업부 2026.12.24 발표 기준. 자격·일정은 사업별 공고문을 확인하세요.</p>
+ <div class="foot"><img src="../../template/logo_wide_light.png"><span class="page">7 / 7</span></div></section>
+
+</body></html>
